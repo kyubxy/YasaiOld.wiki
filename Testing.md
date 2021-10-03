@@ -1,8 +1,10 @@
-Because Yasai is a largely visual project, there is very little unit testing capability. Instead, distinct features of the framework are tested in isolated environments known as *test scenarios*. These test scenarios serve as separate screens where individual features can be implemented and tested against. A good test scenario is one which tests a small portion of the framework and provides visual cues (such as text) to clearly indicate whether everything is working as expected.
+Because Yasai is a largely visual project, there is very little unit testing capability. Instead, distinct features of the framework are tested in isolated environments known as *test scenarios*. These test scenarios serve as separate screens where individual features can be implemented and tested. 
 
-To create a new test scenario, make a new class under `Yasai.Scenarios` named `<Thing you want to test>Test`. As the testing interface uses reflection to scan the entire test namespace however, placing the test scenario in a different namespace entirely is possible.
+A good test scenario is one which tests a small portion of the framework and provides visual cues (such as text) to clearly indicate whether everything is working as expected.
 
-In the newly created class place the `[TestScenario]` attribute on the class. If you are using an IDE like rider, it will probably tell you the class is unused, you can ignore this message. Finally, ensure the class inherits `Scenario`. Altogether the class should look like the following:
+To create a new test scenario, make a new class under `Yasai.Scenarios` named `<Thing you want to test>Test`. As the testing interface uses reflection to scan the entire test namespace however, placing the test scenario in a different folder is possible.
+
+In the newly created class add the `[TestScenario]` attribute to the class. If you are using an IDE like rider, it will probably tell you the class is unused, you can ignore this message. Finally, ensure the class inherits `Scenario`. Altogether the class should look like the following:
 
 ```cs
 namespace Yasai.Tests.Scenarios
