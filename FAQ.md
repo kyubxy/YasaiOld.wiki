@@ -1,6 +1,6 @@
 Here are some common scenarios you may face whilst using the framework. An effort to better document the code will be done later.
 
-# Toggling fullscreen during runtime
+# Toggling fullscreen after initialisation
 Although it is possible to fullscreen the application at the start by enabling it in the `GameWindowSettings` object you give to the `Game` constructor, it may not be as obvious to fullscreen the application past this point.
 
 The game class already exposes the OpenTK window object, to enable fullscreen simply modify its `WindowState` property. The following code will do exaclty that.
